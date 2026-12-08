@@ -30,12 +30,32 @@ To disable the fan checks on the device itself, navigate to **Configuration** &g
 
 ### Disabling Power Supply Fan Checks
 
-| Device Series | Methods for Disabling Power Supply Fans |
-| ------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------- |
-| **M3X, M5X, M6X, M7X** | Use the Disable Power Fan function |
-| **M2X** | Update the PSU firmware automatically using the **Upgrade PSU Firmware** function |
-| Update the PSU firmware automatically or manually using the **Air To Liquid Tool** utility |  |
-| Use a **fan emulator** (dummy plug) |  |
+<table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; font-family: sans-serif; width: 100%;">
+  <thead>
+    <tr style="background-color: #f2f2f2; text-align: left;">
+      <th style="width: 40%;">Device Series</th>
+      <th style="width: 60%;">Methods for Disabling Power Supply Fans</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>M3X, M5X, M6X, M7X</strong></td>
+      <td>Use the Disable Power Fan function</td>
+    </tr>
+    <tr>
+      <td rowspan="3">
+        <strong>M2X</strong><br>
+      </td>
+      <td>Update the PSU firmware automatically using the <strong>Upgrade PSU Firmware</strong> function</td>
+    </tr>
+    <tr>
+      <td>Update the PSU firmware automatically or manually using the <strong>Air To Liquid Tool</strong> utility</td>
+    </tr>
+    <tr>
+      <td>Use a <strong>fan emulator</strong> (dummy plug)</td>
+    </tr>
+  </tbody>
+</table>
 
 #### Disabling PSU Fan Checks for M3X, M5X, M6X, and M7X Series Devices
 
