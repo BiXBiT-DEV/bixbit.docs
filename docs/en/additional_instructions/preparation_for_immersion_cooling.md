@@ -41,8 +41,8 @@ To disable the fan checks on the device itself, navigate to **Configuration** &g
     <tr>
       <td rowspan="2"><strong>M3X, M5X, M6X, M7X</strong></td>
       <td>Use the Disable Power Fan function</td>
-    <tr>
-      <td>Use a <strong>fan emulator</strong> (dummy plug)</td>
+      <tr>
+       <td>Use a <strong>fan emulator</strong> (dummy plug)</td>
     </tr>
     </tr>
     <tr>
