@@ -38,7 +38,7 @@ order: 0
   </thead>
   <tbody>
     <tr>
-      <td><strong>M3X, M5X, M6X</strong></td>
+      <td><strong>M3X, M5X, M6X, M7X</strong></td>
       <td>Используйте функцию Disable Power Fan</td>
     </tr>
     <tr>
