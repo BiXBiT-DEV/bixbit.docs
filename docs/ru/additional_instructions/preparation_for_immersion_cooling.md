@@ -38,11 +38,8 @@ order: 0
   </thead>
   <tbody>
     <tr>
-      <td rowspan="2"><strong>M3X, M5X, M6X, M7X</strong></td>
+      <td><strong>M3X, M5X, M6X, M7X</strong></td>
       <td>Используйте функцию Disable Power Fan</td>
-      <tr>
-       <td>Используйте <strong>эмулятор вентилятора</strong> (обманку)</td>
-    </tr>
     </tr>
     <tr>
       <td rowspan="3">
