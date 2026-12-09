@@ -74,14 +74,6 @@ order: 0
 - Данная функция может использоваться также и для охлаждения устройства не штатными кулерами.
 :::
 
-#### Additional PSU
-
-Данный режим предназначен для подключения к устройству **дополнительного блока питания**.
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/kOgeGRJ6npc?si=vUFrW0v1bNYAk9fb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/9QC2ueL1E2g?si=tqdFmj6rYZERgj0V" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
 #### Startup Cooling Fan Speed %
 
 Данный параметр предназначен для настройки скорости вращения кулеров (в процентах) с момента окончания продувки (обороты кулеров – 100%) до момента начала работы устройства. С какой скорости устройство начинает охлаждение. <u>Не отключает начальную продувку устройства – то есть, шуметь при запуске будет в любом случае.</u>
