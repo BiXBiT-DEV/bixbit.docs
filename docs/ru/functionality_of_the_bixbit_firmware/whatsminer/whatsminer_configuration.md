@@ -1,9 +1,10 @@
 ---
 title: Раздел Configuration
 seoTitle: "Прошивка Whatsminer: раздел Configuration | BiXBiT Docs"
-description: "Раздел Configuration прошивки BiXBiT для Whatsminer: сеть, пулы,
-  профили разгона, Profile Switcher, Hotel Fee, управление БП, платы,
-  температуры и прокси."
+description: >-
+  Раздел Configuration прошивки BiXBiT для Whatsminer: сеть, пулы, профили
+  разгона, Profile Switcher, Hotel Fee, управление БП, платы, температуры и
+  прокси.
 order: 0
 ---
 # Раздел Configuration
@@ -59,7 +60,7 @@ order: 0
 
 На данной вкладке находятся различные опции предназначенные для разгона устройства
 
-![Вкладка Overclock для Whatsminer: Liquid Cooling, Additional PSU, скорость вентиляторов, Fan Mode, профиль, Advanced Options](/images/image-58.png)
+![Вкладка Overclock для Whatsminer: Liquid Cooling, Enable Power Fan/Disable Power Fan, скорость вентиляторов, Fan Mode, профиль, Advanced Options](/images/overclock-new.png)
 
 #### Liquid Cooling
 
