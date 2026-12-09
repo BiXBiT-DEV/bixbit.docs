@@ -1,9 +1,10 @@
 ---
 title: Configuration Section
 seoTitle: "Whatsminer Firmware: Configuration Section | BiXBiT Docs"
-description: "Whatsminer Configuration in BiXBiT firmware: network, pools,
-  overclock profiles, Profile Switcher, Hotel Fee, PSU control, boards, temp
-  limits and proxy."
+description: >-
+  Whatsminer Configuration in BiXBiT firmware: network, pools, overclock
+  profiles, Profile Switcher, Hotel Fee, PSU control, boards, temp limits and
+  proxy.
 order: 0
 ---
 # Configuration Section
@@ -59,7 +60,7 @@ On this tab, you can specify connection details for pools. Up to 3 pools are sup
 
 This tab contains various options intended for overclocking the device.
 
-![Whatsminer Overclock tab: Liquid Cooling, Additional PSU, fan speed and mode, current profile, Advanced Options](/images/image-58.png)
+![Whatsminer Overclock tab: Liquid Cooling, Enable Power Fan/Disable Power Fan, fan speed and mode, current profile, Advanced Options](/images/overclock-new.png)
 
 #### Liquid Cooling
 
@@ -72,14 +73,6 @@ When this checkbox is activated, the device's fans are no longer checked by soft
 - If you enable this mode and leave the fans on the device, they will spin, but the device will not be able to control their speed.
 - This function can also be used for cooling the device with non-stock fans.
 :::
-
-#### Additional PSU
-
-This mode is intended for connecting an **additional power supply** to the device.
-
-
-
-&nbsp;
 
 #### Startup Cooling Fan Speed %
 
