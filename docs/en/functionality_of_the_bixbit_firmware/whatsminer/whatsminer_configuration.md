@@ -74,6 +74,18 @@ When this checkbox is activated, the device's fans are no longer checked by soft
 - This function can also be used for cooling the device with non-stock fans.
 :::
 
+#### Enable Power Fan/Disable Power Fan 
+
+These buttons are used to enable/disable the power supply fan check.
+ 
+::: warning
+Disabling the power supply fan check is intended exclusively for immersion cooling. Also note that this function is not supported on some power supplies, mostly older ones.
+:::
+
+::: warning
+To disable the power supply fan check, make sure to enable the **\[Liquid Cooling\]** checkbox and leave it enabled. If it is not enabled, "Enable Power Fan" is always turned on automatically, which means the power supply fan check is active.
+:::
+
 #### Startup Cooling Fan Speed %
 
 This parameter is intended to set the fan speed (as a percentage) from the moment the purge ends (fan speed at 100%) to the moment the device starts operating. It determines the speed at which the device begins cooling. ++It does not disable the initial device purge — so it will still be noisy at startup.++
