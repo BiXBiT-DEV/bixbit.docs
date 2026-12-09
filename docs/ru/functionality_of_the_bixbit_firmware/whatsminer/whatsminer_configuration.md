@@ -1,9 +1,10 @@
 ---
 title: Раздел Configuration
 seoTitle: "Прошивка Whatsminer: раздел Configuration | BiXBiT Docs"
-description: "Раздел Configuration прошивки BiXBiT для Whatsminer: сеть, пулы,
-  профили разгона, Profile Switcher, Hotel Fee, управление БП, платы,
-  температуры и прокси."
+description: >-
+  Раздел Configuration прошивки BiXBiT для Whatsminer: сеть, пулы, профили
+  разгона, Profile Switcher, Hotel Fee, управление БП, платы, температуры и
+  прокси.
 order: 0
 ---
 # Раздел Configuration
@@ -59,7 +60,7 @@ order: 0
 
 На данной вкладке находятся различные опции предназначенные для разгона устройства
 
-![Вкладка Overclock для Whatsminer: Liquid Cooling, Additional PSU, скорость вентиляторов, Fan Mode, профиль, Advanced Options](/images/image-58.png)
+![Вкладка Overclock для Whatsminer: Liquid Cooling, Enable Power Fan/Disable Power Fan, скорость вентиляторов, Fan Mode, профиль, Advanced Options](/images/overclock-new.png)
 
 #### Liquid Cooling
 
@@ -73,13 +74,19 @@ order: 0
 - Данная функция может использоваться также и для охлаждения устройства не штатными кулерами.
 :::
 
-#### Additional PSU
+#### Enable Power Fan/Disable Power Fan 
 
-Данный режим предназначен для подключения к устройству **дополнительного блока питания**.
+Эти кнопки предназначены для включения/отключения проверки вентилятора блока питания.
+ 
+::: warning
+Отключение проверки вентиляторов блока питания производится исключительно для иммерсионного охлаждения. Стоит так же отметить, что в некоторых блоках питания эта функция не поддерживается, преимущественно в старых.
+:::
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/kOgeGRJ6npc?si=vUFrW0v1bNYAk9fb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+::: warning
+Чтобы отключить проверку вентилятора блока питания, обязательно включите чекбокс **\[Liquid Cooling\]** и не отключайте его. Если он не активирован, всегда автоматически включается "Enable Power Fan", то есть проверка вентиляторов блока питания.
+:::
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/9QC2ueL1E2g?si=tqdFmj6rYZERgj0V" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 
 #### Startup Cooling Fan Speed %
 
