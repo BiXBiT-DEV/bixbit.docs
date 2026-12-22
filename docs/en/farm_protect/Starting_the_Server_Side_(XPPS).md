@@ -37,7 +37,9 @@ The server side of the proxy allows you to create a remote node for connecting t
 - `host: str` - IP address of the device running the program;
 - `port: int` - port for connection.
 
+::: info
 ***Note:** By default, the program listens for all connections on port 4444, so it can be launched without additional configuration and used immediately.*
+:::
 
 **Step 6:** After starting the server side, specify the server IP address. This can be done in two ways.
 
@@ -55,8 +57,11 @@ The server side of the proxy allows you to create a remote node for connecting t
 
 6. After filling in all the data, click the **"Add server"** button
 
-On successful addition of the server to the program, you will see the message shown in the screenshot; it means the server is active and working  
+On successful addition of the server to the program, you will see the message shown in the screenshot; it means the server is active and working
+
+::: info  
 ***Note!** It may take a few minutes for this message to appear*
+:::
 
 ![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/farm-protect-server-4.png)
 
