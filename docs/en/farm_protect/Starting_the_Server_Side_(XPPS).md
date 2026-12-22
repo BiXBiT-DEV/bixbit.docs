@@ -62,8 +62,6 @@ On successful addition of the server to the program, you will see the message sh
 
 **Method 2, only for BiXBiT firmware:**
 
-***Internal note!** If screenshots are needed for this method, they will be added later. At the time of writing the article, there was no access to the firmware version with FP; it reports error 505 when downloading the firmware. Also, I would double-check everything in the new user manual.*
-
 **For WhatsMiner devices:**  
 
 1. Go to the device web interface along the path: Miner → Miner Configuration, then open the Proxy subtab.
