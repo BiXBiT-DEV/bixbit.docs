@@ -3,7 +3,7 @@ title: Раздел Settings(Настройки)
 seoTitle: Farm protect | Настройки farm protect | BiXBiT Docs
 description: >-
   Этот раздел предназначен для настройки программы: управления пулами, настройки
-  XPPS-подключений и проверки обновлений.
+  XPPS-подключений и проверки обновлений в приложении Farm protect.
 order: 0
 ---
 # Раздел Settings(Настройки)
