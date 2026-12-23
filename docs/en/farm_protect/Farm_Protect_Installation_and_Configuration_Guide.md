@@ -68,7 +68,8 @@ After that, once you open the Farm Protect application, in the "Devices" tab you
 
 After that, once you open the Farm Protect application, in the "Devices" tab you should see that in the **"Auto devices"** subtab a device has appeared with the status **"Active"**
 
-**Instructions for Adding Your Own Pools for Proxying:**  
+**Instructions for Adding Your Own Pools for Proxying:** 
+ 
 **Step 1:** In the Farm Protect program, go to the "Pools" tab
 
 ![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/farm-protect-1.png)
