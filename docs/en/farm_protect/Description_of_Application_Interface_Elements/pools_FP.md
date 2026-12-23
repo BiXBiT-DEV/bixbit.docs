@@ -32,8 +32,8 @@ The Pools page is intended for monitoring connected pools and viewing their stat
    :::
 4. In the table below, you can select one of the following display options:
    - All - display of all pools.
-   - Via Farm Protect - display of pools added through the pool proxying [feature](en/farm_protect/Farm_Protect_Installation_and_Configuration_Guide.html#).
-   - Auto pools - display of pools added through the auto pools feature. {link to: **Instructions for Adding Auto Pools:**}
+   - Via Farm Protect - display of pools added through the pool proxying [feature](en/farm_protect/Farm_Protect_Installation_and_Configuration_Guide.html#Instructions-for-Adding-Your-Own-Pools-for-Proxying:).
+   - Auto pools - display of pools added through the auto pools feature. 
 5. Search for a pool in the table below works by its address.
 6. The "Export to CSV" button allows you to export the pool table below in CSV format.
 7. The table contains the following information:
