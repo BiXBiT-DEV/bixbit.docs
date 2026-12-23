@@ -9,6 +9,7 @@ order: 0
 # Instructions for Installing and Configuring the Program
 
 ::: info
+
 ## ***System Requirements***
 
 *Farm Protect requires 1 CPU core, 512 MB of RAM, and 1 GB of storage. As devices are connected, requirements increase: the more devices connected, the more CPU and RAM resources are required. Also, to run the program, you must have the [Microsoft Visual C++ Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-180) library installed (2015–2022)* 
@@ -20,10 +21,10 @@ In this option, traffic is saved but not encrypted. If your goal is traffic encr
 
 ### **First Launch**
 
-**Step 1:** Download the Farm Protect program from our website: {link to download page}.
+**Step 1:** Download the Farm Protect program from our website.
 
 **Step 2:** Launch the program. You will be prompted to provide an email to register an account and review the privacy policy. Review the policy and check the consent checkbox. Then enter your email and click the "Send verification code" button. A confirmation code will be sent to your email. Enter it in the "Verification code" field and click the registration confirmation button.
- 
+
 ::: info  
 ***Note!** At this stage you can also immediately select the desired connection type. If you are not yet sure about your choice, leave the "Connection" field at default.*  
 :::
@@ -78,7 +79,7 @@ After that, once you open the Farm Protect application, in the "Devices" tab you
 
 **Step 3:** After clicking the button, a window will open where you need to fill in each field:  
 
-::: warning   
+::: warning  
 ***Attention!** The data provided in this step are approximate and non-working; do not use them in practice.*
 :::
 
@@ -111,7 +112,7 @@ Click the copy icon for any of the suggested addresses.
 
 **Step 7:** Depending on the device type, go along the following path in the device web interface:
 
-::: warning   
+::: warning  
 ***Attention!** BiXBiT firmware is used as an example; with other firmware, you will need to find the tab where you change pools yourself and specify the address we copied from Farm Protect in the previous step as the pool URL. The pool worker and password remain the same as those you use on the pool you proxied.*
 :::
 
