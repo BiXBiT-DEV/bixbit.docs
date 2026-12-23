@@ -68,15 +68,15 @@ After that, once you open the Farm Protect application, in the "Devices" tab you
 
 After that, once you open the Farm Protect application, in the "Devices" tab you should see that in the **"Auto devices"** subtab a device has appeared with the status **"Active"**
 
-### **Instructions for Adding Your Own Pools for Proxying:** 
+### **Instructions for Adding Your Own Pools for Proxying:**
 
 **Step 1:** In the Farm Protect program, go to the "Pools" tab
 
-![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/farm-protect-1.png)
+![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/farm-protect-1-en.png)
 
 **Step 2:** Click the "Add Pool" button
 
-![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/farm-protect-2.png)
+![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/farm-protect-2-en.png)
 
 **Step 3:** After clicking the button, a window will open where you need to fill in each field:  
 
@@ -90,7 +90,7 @@ After that, once you open the Farm Protect application, in the "Devices" tab you
 
 Below is a screenshot of an example of filling in these fields; after filling in all the data, click the "Add Pool" button:
 
-![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/farm-protect-3.png)
+![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/farm-protect-3-en.png)
 
 **Step 4:** After adding the pool, make sure the pool is currently working; this information can be seen in the pools table in the **"Status"** column, where the status should be **"Working"**  
 
@@ -100,7 +100,7 @@ Below is a screenshot of an example of filling in these fields; after filling in
 
 **Step 5:** Then click the **"Connect"** button
 
-![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/farm-protect-4.png)
+![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/farm-protect-4-en.png)
 
 **Step 6:** Then a window will open with many addresses; here you need to choose any address, taking into account only whether your firmware supports TLS. If the firmware supports TLS, we always recommend choosing it. Below are the differences between TLS and TCP:
 
@@ -109,7 +109,7 @@ Below is a screenshot of an example of filling in these fields; after filling in
 
 Click the copy icon for any of the suggested addresses.
 
-![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/farm-protect-5.png)
+![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/farm-protect-5-en.png)
 
 **Step 7:** Depending on the device type, go along the following path in the device web interface:
 
@@ -135,4 +135,4 @@ After that, in the "Devices" tab a device should appear with the status "Active"
 ***Note!** If the device does not appear in this tab, then most likely the address you copied from step 6 may not be working. Try choosing another address from those suggested. If none of the addresses work and you entered all data correctly, contact technical support.*
 :::
 
-![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/farm-protect-6.png)
+![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/farm-protect-6-en.png)
