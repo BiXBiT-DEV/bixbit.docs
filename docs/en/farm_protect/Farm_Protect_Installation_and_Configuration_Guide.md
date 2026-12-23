@@ -84,9 +84,9 @@ After that, once you open the Farm Protect application, in the "Devices" tab you
 ***Attention!** The data provided in this step are approximate and non-working; do not use them in practice.*
 :::
 
-1. Pool URL - Here you need to enter the pool that needs to be proxied
-2. Proxy Port - the port of the local machine through which devices connect to the proxy, and the proxy redirects them to the desired pool. In most cases, the required port number is specified after the ":" character in the address of the pool itself or the local proxy server. For example, if your pool is "stratum+tcp://[mining-pool-02.com:4444](http://mining-pool-02.com:4444)", you need to enter 4444 in this field.
-3. Pool algorithm - the proxy itself determines which algorithm the pool belongs to when you click the determine algorithm button, but if determination fails, the algorithm can be selected manually.
+1. Pool url - Here you need to enter the pool that needs to be proxied
+2. ASIC Port - the port of the local machine through which devices connect to the proxy, and the proxy redirects them to the desired pool. In most cases, the required port number is specified after the ":" character in the address of the pool itself or the local proxy server. For example, if your pool is "stratum+tcp://[mining-pool-02.com:4444](http://mining-pool-02.com:4444)", you need to enter 4444 in this field.
+3. Pool coin - the proxy itself determines which algorithm the pool belongs to when you click the determine algorithm button, but if determination fails, the algorithm can be selected manually.
 
 Below is a screenshot of an example of filling in these fields; after filling in all the data, click the "Add Pool" button:
 
