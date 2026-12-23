@@ -10,26 +10,26 @@ The Pools page is intended for monitoring connected pools and viewing their stat
 
 ![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/pools-fp.png)
 
-1. The "Add pool" button opens a form for adding pools for proxying. More details about adding a pool are described in this instruction {link to **Instructions for Adding Your Own Pools for Proxying:**}
+1. The "Add pool" button opens a form for adding pools for proxying. More details about adding a pool are described in this instruction.
 2. This block contains three buttons. Description from left to right:
    - Coin selection button - two coins are available: LTC and BTC. When a coin is selected, information is displayed only for that coin.
    - Notifications button (bell icon) - when clicked, opens a menu with a list of all notifications.
    - Connection instructions button (question mark icon) - when clicked, opens a window with instructions for connecting devices to the program.
 3. Contains 3 main blocks:
    - Hashrate - displays the total hashrate of all pools.
-   - Shares - number of accepted shares.  
+   - Shares - number of accepted shares.
 
-  ::: info  
-   ***Note!** Why these numbers may differ from the Devices tab:*
-   
-     *The Devices tab shows what Farm Protect received from your devices. The Pools tab shows what the pool accepted. The numbers differ for three reasons:*
-     - *Farm Protect combines shares from devices and sends fewer but heavier shares to the pool;*
-     - *Farm Protect does not send stale and duplicate shares, since the pool would reject them anyway;*
-     - *The pool may reject some of the forwarded shares on its own.*
-   
-     *Therefore, Shares on the Pools tab may be lower. Accepted Difficulty should be almost the same as on the Devices tab.*
+   ::: info  
+    ***Note!** Why these numbers may differ from the Devices tab:*
+
+      *The Devices tab shows what Farm Protect received from your devices. The Pools tab shows what the pool accepted. The numbers differ for three reasons:*
+   - *Farm Protect combines shares from devices and sends fewer but heavier shares to the pool;*
+   - *Farm Protect does not send stale and duplicate shares, since the pool would reject them anyway;*
+   - *The pool may reject some of the forwarded shares on its own.*
+
+      *Therefore, Shares on the Pools tab may be lower. Accepted Difficulty should be almost the same as on the Devices tab.*
    - Difficulty - total difficulty of all shares.
-  :::
+   :::
 4. In the table below, you can select one of the following display options:
    - All - display of all pools.
    - Via Farm Protect - display of pools added through the pool proxying feature. {link to: **Instructions for Adding Your Own Pools for Proxying:**}
