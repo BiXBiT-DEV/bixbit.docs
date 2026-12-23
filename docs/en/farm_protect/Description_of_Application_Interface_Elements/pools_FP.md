@@ -18,6 +18,8 @@ The Pools page is intended for monitoring connected pools and viewing their stat
 3. Contains 3 main blocks:
    - Hashrate - displays the total hashrate of all pools.
    - Shares - number of accepted shares.  
+
+  ::: info  
    ***Note!** Why these numbers may differ from the Devices tab:*
    
      *The Devices tab shows what Farm Protect received from your devices. The Pools tab shows what the pool accepted. The numbers differ for three reasons:*
@@ -27,6 +29,7 @@ The Pools page is intended for monitoring connected pools and viewing their stat
    
      *Therefore, Shares on the Pools tab may be lower. Accepted Difficulty should be almost the same as on the Devices tab.*
    - Difficulty - total difficulty of all shares.
+  :::
 4. In the table below, you can select one of the following display options:
    - All - display of all pools.
    - Via Farm Protect - display of pools added through the pool proxying feature. {link to: **Instructions for Adding Your Own Pools for Proxying:**}
