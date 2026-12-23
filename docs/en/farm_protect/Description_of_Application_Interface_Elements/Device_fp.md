@@ -18,7 +18,8 @@ The Devices page is intended for monitoring connected devices and viewing their 
    - Connection instructions button (question mark icon) - when clicked, opens a window with instructions for connecting devices to the program.
 4. Contains 3 main blocks:
    - Hashrate - current total hashrate of the devices.
-   - Shares - number of accepted shares.  
+   - Shares - number of accepted shares.
+  ::: info    
    ***Note!** Why these numbers may differ from the Pools tab:*
    
      *The Devices tab shows what Farm Protect received from your devices. The Pools tab shows what the pool accepted. The numbers differ for three reasons:*
@@ -27,6 +28,7 @@ The Devices page is intended for monitoring connected devices and viewing their 
      - *The pool may reject some of the forwarded shares on its own.*
    
      *Therefore, Shares on the Devices tab may be higher. Accepted Difficulty should be almost the same as on the Pools tab.*
+  :::
    - Difficulty - total difficulty of all shares.
 5. Selection of displayed devices in the table below; the following display options can be selected in the table:
    - All - display of all devices.
