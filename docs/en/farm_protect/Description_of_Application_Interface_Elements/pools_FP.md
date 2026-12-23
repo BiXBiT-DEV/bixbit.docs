@@ -46,4 +46,4 @@ The Pools page is intended for monitoring connected pools and viewing their stat
    - Difficulty - current mining difficulty on this pool.
    - Devices - number of devices connected to this pool.
    - Last share - how long ago the device sent a share.
-   - Connection - opens a menu with proxied pool addresses required for connecting devices to Farm Protect. {link to **instructions for adding your own pools for proxying**}
+   - Connection - opens a menu with proxied pool addresses required for connecting devices to Farm Protect. **instructions for adding your own pools for proxying**.
