@@ -10,7 +10,7 @@ The Devices page is intended for monitoring connected devices and viewing their 
 
 ![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/devices-fp.png)
 
-1. The "Expand analytics" button opens a form offering to connect AMS and describing its advantages. {after the AMS article is reworked, a link to the article can be added}
+1. The "Expand analytics" button opens a form offering to connect AMS and describing its advantages.
 2. The "Optimize performance" button opens a form offering to install our firmware for your devices.
 3. This block contains three buttons. Description from left to right:
    - Coin selection button - two coins are available: LTC and BTC. When a coin is selected, statistics are displayed only for that coin.
@@ -19,8 +19,8 @@ The Devices page is intended for monitoring connected devices and viewing their 
 4. Contains 3 main blocks:
    - Hashrate - current total hashrate of the devices.
    - Shares - number of accepted shares.
-  ::: info    
-   ***Note!** Why these numbers may differ from the Pools tab:*
+   ::: info  
+    ***Note!** Why these numbers may differ from the Pools tab:*
    
      *The Devices tab shows what Farm Protect received from your devices. The Pools tab shows what the pool accepted. The numbers differ for three reasons:*
      - *Farm Protect combines shares from devices and sends fewer but heavier shares to the pool;*
@@ -28,7 +28,7 @@ The Devices page is intended for monitoring connected devices and viewing their 
      - *The pool may reject some of the forwarded shares on its own.*
    
      *Therefore, Shares on the Devices tab may be higher. Accepted Difficulty should be almost the same as on the Pools tab.*
-  :::
+     :::
    - Difficulty - total difficulty of all shares.
 5. Selection of displayed devices in the table below; the following display options can be selected in the table:
    - All - display of all devices.
