@@ -17,7 +17,7 @@ order: 0
 
 ## **Farm Protect: Starting the Client Side**
 
-In this option, traffic is saved but not encrypted. If your goal is traffic encryption, go straight to the "Starting the Server Side (XPPS)" section.
+In this option, traffic is saved but not encrypted. If your goal is traffic encryption, go straight to the "[Starting the Server Side (XPPS)](en/farm_protect/Starting_the_Server_Side_(XPPS).html)" section.
 
 ### **First Launch**
 
@@ -31,13 +31,13 @@ In this option, traffic is saved but not encrypted. If your goal is traffic encr
 
 ### **Instructions for Adding Auto Pools:**
 
-Auto pools are a feature that works only with BiXBiT firmware. It allows you to set the IP address of the client or server proxy in the device settings, after which the device switches to "global proxy" mode. In this mode, the device proxies AMS traffic and all its pools through the specified address. If you do not have BiXBiT firmware or do not have a proxy server, this method is not suitable for you. In this case, proceed to the "Instructions for Adding Pools for Proxying" section.
+Auto pools are a feature that works only with BiXBiT firmware. It allows you to set the IP address of the client or server proxy in the device settings, after which the device switches to "global proxy" mode. In this mode, the device proxies AMS traffic and all its pools through the specified address. If you do not have BiXBiT firmware or do not have a proxy server, this method is not suitable for you. In this case, proceed to the "[Instructions for Adding Pools for Proxying](en/farm_protect/Farm_Protect_Installation_and_Configuration_Guide.md#Instructions-for-Adding-Your-Own-Pools-for-Proxying:)" section.
 
 After specifying the IP address, adding and configuring pools on the device happens automatically. Auto pools are used only for global proxying and are not suitable for direct connection. In essence, they are identical to regular pools except for this limitation. Below is a step-by-step guide to get auto pools working.
 
 #### **For WhatsMiner devices:**
 
-**Step 1:** Install the current version of BiXBiT firmware if you haven't done so yet {link to firmware downloads}. The firmware installation instructions are here: {link to firmware installation instructions}
+**Step 1:** Install the current version of [BiXBiT](https://bixbit.io/firmwares) firmware if you haven't done so yet . The firmware installation instructions are [here](installing_and_updating_bixbit_firmware/whatsminer.html)
 
 **Step 2:** Go to the device web interface along the path: Miner → Miner Configuration, then open the Proxy subtab.
 
@@ -55,7 +55,7 @@ After that, once you open the Farm Protect application, in the "Devices" tab you
 
 **For AntMiner devices:**
 
-**Step 1:** Install the current version of BiXBiT firmware if you haven't done so yet {link to firmware downloads}. The firmware installation instructions are here: {link to firmware installation instructions}  
+**Step 1:** Install the current version of [BiXBiT](https://bixbit.io/firmwares) firmware if you haven't done so yet. The firmware installation instructions are [here.](/installing_and_updating_bixbit_firmware/antminer.html)  
 **Step 2:** Go to the device web interface along the path: Settings, then open the Proxy subtab.  
 **Step 3:** In the "Proxy type" field, select type "Farm"  
 **Step 4:** Then fill in the fields:
