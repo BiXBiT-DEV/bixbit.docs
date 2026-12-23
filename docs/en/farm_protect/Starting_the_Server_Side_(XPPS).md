@@ -97,6 +97,6 @@ After this, the proxy or device will check the server availability and, if every
 4. Click the **"Save"** button
 5. In the configuration file "server.conf", specify the xpps value (example address: 192.168.1.10:4444). Do not forget to save the changes made to the file, then launch FarmProtect.
 
-![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/farm-protect-server-5.png)
+![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/farm-protect-server-5-en.png)
 
 After this, the proxy or device will check the server availability and, if everything is fine, will start working through it. If the server is unavailable or another error occurs, the program will output a message to the console or log.
