@@ -10,7 +10,7 @@ The Pools page is intended for monitoring connected pools and viewing their stat
 
 ![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/pools-fp.png)
 
-1. The "Add pool" button opens a form for adding pools for proxying. More details about adding a pool are described in this instruction.
+1. The "Add pool" button opens a form for adding pools for proxying. More details about adding a pool are described in this [instruction](en/farm_protect/Farm_Protect_Installation_and_Configuration_Guide.html#Instructions-for-Adding-Your-Own-Pools-for-Proxying:).
 2. This block contains three buttons. Description from left to right:
    - Coin selection button - two coins are available: LTC and BTC. When a coin is selected, information is displayed only for that coin.
    - Notifications button (bell icon) - when clicked, opens a menu with a list of all notifications.
