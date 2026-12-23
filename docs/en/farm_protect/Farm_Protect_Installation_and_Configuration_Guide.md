@@ -92,7 +92,7 @@ Below is a screenshot of an example of filling in these fields; after filling in
 
 ![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/farm-protect-3-en.png)
 
-**Step 4:** After adding the pool, make sure the pool is currently working; this information can be seen in the pools table in the **"Status"** column, where the status should be **"Working"**  
+**Step 4:** After adding the pool, make sure the pool is currently working; this information can be seen in the pools table in the **"Status"** column, where the status should be **"Alive"**  
 
 ::: info 
 ***Note!** Immediately after adding the pool, you need to wait a couple of minutes before the status changes to "Working". If the status does not update for more than 10 minutes, double-check that you entered the correct data from the previous step, and if everything is correct, contact technical support.*
