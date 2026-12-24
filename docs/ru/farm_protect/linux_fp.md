@@ -6,7 +6,7 @@ seoTitle: >-
 description: Запуск Farm protect и XPPS-сервера в Linux
 order: 0
 ---
-# Запуск XProxy и XPPS-сервера в Linux
+# Запуск Farm protect и XPPS-сервера в Linux
 
 ## Назначение и область применения
 
