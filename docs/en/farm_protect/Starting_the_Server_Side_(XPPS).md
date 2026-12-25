@@ -39,15 +39,15 @@ One XPPS session is created for the proxy or agent. Within the session, separate
 
 **Step 2:** Create a shortcut for the application.
 
-![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/farm-protect-server-1.png)
+![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/farm-protect-server-1-en.png)
 
 **Step 3:** Right-click the created shortcut and find the "Properties" item.
 
-![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/farm-protect-server-2.png)
+![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/farm-protect-server-2-en.png)
 
 **Step 4:** In the window that opens, find the "Target" field. At the very end, add the following: `--server`, then click the "Apply" button and then "OK".
 
-![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/farm-protect-server-3.png)
+![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/farm-protect-server-3-en.png)
 
 **Step 5:** Launch the shortcut. After launch, a console will open and the configuration file **"server.conf"** will appear. To open the folder with it immediately, press Win+R, enter `%appdata%\BiXBiT\FarmProtect\data` and press Enter. The file itself can be opened in any text editor, for example in "Notepad". In the configuration file you can configure:
 
@@ -106,7 +106,7 @@ On successful addition of the server to the program, you will see the message sh
 ***Note!** It may take a few minutes for this message to appear*
 :::
 
-![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/farm-protect-server-4.png)
+![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/farm-protect-server-4-en.png)
 
 **Method 2, only for BiXBiT firmware:**
 
@@ -123,7 +123,7 @@ On successful addition of the server to the program, you will see the message sh
 4. Click the **"Save&amp;Apply"** button
 5. In the configuration file "server.conf", specify the xpps value (example address: 192.168.1.10:4444). Do not forget to save the changes made to the file, then launch FarmProtect.
 
-![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/farm-protect-server-5.png)
+![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/farm-protect-server-5-en.png)
 
 After this, the proxy or device will check the server availability and, if everything is fine, will start working through it. If the server is unavailable or another error occurs, the program will output a message to the console or log.
 
@@ -140,7 +140,7 @@ After this, the proxy or device will check the server availability and, if every
 4. Click the **"Save"** button
 5. In the configuration file "server.conf", specify the xpps value (example address: 192.168.1.10:4444). Do not forget to save the changes made to the file, then launch FarmProtect.
 
-![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/farm-protect-server-5.png)
+![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/farm-protect-server-5-en.png)
 
 After this, the proxy or device will check the server availability and, if everything is fine, will start working through it. If the server is unavailable or another error occurs, the program will output a message to the console or log.
 
