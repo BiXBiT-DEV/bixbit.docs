@@ -35,7 +35,7 @@ On this tab, you can configure the use of XPPS servers.
 
 ![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/server-setting-fp.png)
 
-1. The "Add remote server" button opens a form for [adding a remote server (XPPS).](en/farm_protect/Starting_the_Server_Side_(XPPS).html)
+1. The "Add remote server" button opens a form for adding a remote server (XPPS).
 2. Notifications about the remote server state
 3. The table contains information about added remote servers:
    - Server url - the remote server address.
