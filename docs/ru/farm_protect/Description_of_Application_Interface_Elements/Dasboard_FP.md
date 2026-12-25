@@ -9,7 +9,7 @@ order: 0
 ---
 Dashboard - это стартовая страница приложения. Она открывается сразу после запуска и показывает сводную информацию о текущем состоянии программы и подключённых устройств.
 
-![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/dashboard-fp.png)
+![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/dashboard-fp-ru.png)
 
 1. Кнопка "Expand analytics(Расширить аналитику)"
 2. открывает форму с предложением подключить AMS и описанием его преимуществ.
