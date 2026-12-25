@@ -65,7 +65,7 @@ Examples:
 
 ### **Instructions for Adding Auto Pools:**
 
-Auto pools are a feature that works only with BiXBiT firmware. It allows you to set the IP address of the client or server proxy in the device settings, after which the device switches to "global proxy" mode. In this mode, the device proxies AMS traffic and all its pools through the specified address. If you do not have BiXBiT firmware or do not have a proxy server, this method is not suitable for you. In this case, proceed to the instruction «[Instructions for Adding Pools for Proxying](ru/farm_protect/Farm_Protect_Installation_and_Configuration_Guide.html#instructions-for-adding-your-own-pools-for-proxying)».
+Auto pools are a feature that works only with BiXBiT firmware. It allows you to set the IP address of the client or server proxy in the device settings, after which the device switches to "global proxy" mode. In this mode, the device proxies AMS traffic and all its pools through the specified address. If you do not have BiXBiT firmware or do not have a proxy server, this method is not suitable for you. In this case, proceed to the instruction «Instructions for Adding Pools for Proxying».
 
 After specifying the IP address, adding and configuring pools on the device happens automatically. Auto pools are used only for global proxying and are not suitable for direct connection. In essence, they are identical to regular pools except for this limitation. Below is a step-by-step guide to get auto pools working.
 
