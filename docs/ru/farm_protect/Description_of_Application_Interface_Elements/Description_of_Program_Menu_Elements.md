@@ -6,7 +6,7 @@ order: 0
 ---
 Описание элементов меню программы Farm protect
 
-![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/menu-fp.png)
+![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/menu-fp-ru.png)
 
 1. Логотип - при нажатии открывается встроенный браузер с главной страницей сайта BiXBiT. 
 2. Кнопка Dasboard(Обзор) - переход в раздел Dashboard (Обзор).
