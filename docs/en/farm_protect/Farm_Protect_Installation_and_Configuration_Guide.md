@@ -17,7 +17,7 @@ order: 0
 
 ## **Farm Protect: Starting the Client Side**
 
-In this option, traffic is saved but not encrypted. If your goal is traffic encryption, go straight to the section «[Starting the Server Side (XPPS)](ru/farm_protect/Starting_the_Server_Side_(XPPS).html)».
+In this option, traffic is saved but not encrypted. If your goal is traffic encryption, go straight to the section «Starting the Server Side (XPPS)».
 
 ### **First Launch**
 
@@ -35,7 +35,7 @@ In this option, traffic is saved but not encrypted. If your goal is traffic encr
 Supported keys:
 
 | Key | Purpose | Notes |
-| ----------------------- | -------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------- |
+| ----------------------- | ----------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
 | `--config <path>` | Use the specified configuration file instead of the standard `proxy.conf` (or `server.conf` in server mode) | The file is read and written by the application. The path is required |
 | `--log-dir <directory>` | Set the log files directory | Takes precedence over `log_dir` from the configuration |
 | `--server` | Start the XPPS server instead of the PC proxy | Only for builds with the `server` feature; uses `server.conf` |
