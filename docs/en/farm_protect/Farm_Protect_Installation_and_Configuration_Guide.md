@@ -71,7 +71,7 @@ After specifying the IP address, adding and configuring pools on the device happ
 
 #### **For WhatsMiner devices:**
 
-**Step 1:** Install the current version of [BiXBiT](https://bixbit.tech/ru/firmwares) firmware if you haven't done so yet. The firmware installation instructions are here.
+**Step 1:** Install the current version of [BiXBiT](https://bixbit.io/firmwares) firmware if you haven't done so yet. The firmware installation instructions are here.
 
 **Step 2:** Go to the device web interface along the path: Miner → Miner Configuration, then open the Proxy subtab.
 
@@ -89,7 +89,7 @@ After that, once you open the Farm Protect application, in the "Devices" tab you
 
 **For AntMiner devices:**
 
-**Step 1:** Install the current version of [BiXBiT](https://bixbit.tech/ru/firmwares) firmware if you haven't done so yet. The firmware installation instructions are here.  
+**Step 1:** Install the current version of [BiXBiT](https://bixbit.io/firmwares) firmware if you haven't done so yet. The firmware installation instructions are here.  
 **Step 2:** Go to the device web interface along the path: Settings, then open the Proxy subtab.  
 **Step 3:** In the "Proxy type" field, select type "Farm"  
 **Step 4:** Then fill in the fields:
