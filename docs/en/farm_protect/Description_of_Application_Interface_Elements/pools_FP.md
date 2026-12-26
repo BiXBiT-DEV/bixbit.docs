@@ -10,7 +10,7 @@ The Pools page is intended for monitoring connected pools and viewing their stat
 
 ![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/pools-fp.png)
 
-1. The "Add pool" button opens a form for adding pools for proxying. More details about adding a pool are described in this instruction.
+1. The "Add pool" button opens a form for adding pools for proxying. More details about adding a pool are described in this [instruction.](/farm_protect/Farm_Protect_Installation_and_Configuration_Guide.html#instructions-for-adding-your-own-pools-for-proxying)
 2. This block contains three buttons. Description from left to right:
    - Coin selection button - when a specific coin is selected, statistics are displayed only for that coin.
    - Notifications button (bell icon) - when clicked, opens a menu with a list of all notifications.
@@ -21,8 +21,8 @@ The Pools page is intended for monitoring connected pools and viewing their stat
    - Difficulty - total difficulty of all shares.
 4. In the table below, you can select one of the following display options:
    - All - display of all pools.
-   - Via Farm Protect - display of pools added through the pool proxying feature.
-   - Auto pools - display of pools added through the auto pools feature.
+   - Via Farm Protect - display of pools added through the pool proxying [feature](/farm_protect/Farm_Protect_Installation_and_Configuration_Guide.html#instructions-for-adding-your-own-pools-for-proxying).
+   - Auto pools - display of pools added through the auto pools [feature](/farm_protect/Farm_Protect_Installation_and_Configuration_Guide.html#instructions-for-adding-auto-pools).
 5. Search for a pool in the table below works by its address.
 6. The "Export to CSV" button allows you to export the pool table below in CSV format.
 7. The table contains the following information:
@@ -35,4 +35,4 @@ The Pools page is intended for monitoring connected pools and viewing their stat
    - Difficulty - current mining difficulty on this pool.
    - Devices - number of devices connected to this pool.
    - Last share - how long ago the device sent a share.
-   - Connection - opens a menu with proxied pool addresses required for connecting devices to Farm Protect. **instructions for adding your own pools for proxying**.
+   - Connection - opens a menu with proxied pool addresses required for connecting devices to Farm Protect. [**instructions for adding your own pools for proxying**.](/farm_protect/Farm_Protect_Installation_and_Configuration_Guide.html#instructions-for-adding-your-own-pools-for-proxying)
