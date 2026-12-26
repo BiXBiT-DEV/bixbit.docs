@@ -13,7 +13,7 @@ This page is intended for viewing and downloading program logs.
    - proxy.log: The file records proxy operation logs (INFO, WARN, ERROR). Contains proxy operation logs, but all important information is displayed in the web panel. Usually this file is needed by technical support, since it contains the full history of proxy operation. For the user, all important information is displayed in the web panel.
    - server.log: The file records server-side proxy operation logs (INFO, WARN, ERROR). Contains server-side proxy operation logs. This file should be checked when errors occur: most likely, the user will notice them by connection errors on the proxy client or on the devices themselves. The file is also needed by technical support.
 2. This block contains three buttons. Description from left to right:
-   - Coin selection button - two coins are available: LTC and BTC. When a coin is selected, information is displayed only for that coin.
+   - Coin selection button - when a specific coin is selected, statistics are displayed only for that coin.
    - Notifications button (bell icon) - when clicked, opens a menu with a list of all notifications.
    - Connection instructions button (question mark icon) - when clicked, opens a window with instructions for connecting devices to the program.
 3. Block with critical notifications - when clicked, you can view all critical problems. This block may be absent if there are no critical problems in the logs.
