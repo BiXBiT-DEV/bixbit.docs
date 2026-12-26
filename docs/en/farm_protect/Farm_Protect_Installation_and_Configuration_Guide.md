@@ -59,7 +59,7 @@ Examples:
 .\FarmProtect.exe --server --config "D:\Farm protect\server.conf" --log-dir "D:\Farm Protect\server-logs"
 ```
 
-**Do not pass** `--server` **for normal proxy mode.** This key switches the program to the server role. The detailed purpose of this flag is described in the section. «Starting the Server Side (XPPS)»
+**Do not pass** `--server` **for normal proxy mode.** This key switches the program to the server role. The detailed purpose of this flag is described in the section. «[Starting the Server Side (XPPS)](/farm_protect/Starting_the_Server_Side_(XPPS).html)»
 
 :::
 
