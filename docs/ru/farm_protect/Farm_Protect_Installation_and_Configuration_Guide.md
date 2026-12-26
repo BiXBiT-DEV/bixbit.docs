@@ -59,7 +59,7 @@ order: 0
 .\FarmProtect.exe --server --config "D:\Farm protect\server.conf" --log-dir "D:\Farm Protect\server-logs"
 ```
 
-**Не следует передавать `--server` для обычного режима прокси.** Этот ключ переключает программу в серверную роль.
+**Не следует передавать** `--server` **для обычного режима прокси.** Этот ключ переключает программу в серверную роль. Подробное назначение ключа описано в разделе «[Запуск серверной части(XPPS)](/ru/farm_protect/Starting_the_Server_Side_(XPPS).html)».
 
 :::
 
