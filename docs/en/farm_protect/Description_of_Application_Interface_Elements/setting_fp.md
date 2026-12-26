@@ -16,7 +16,7 @@ On this tab, the user can view, add, and delete pools used for proxy operation.
 
 ![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/pool-setting-fp.png)
 
-1. The "Add Pool" button opens a form for adding pools for proxying. More details about adding a pool are described in this instruction.
+1. The "Add Pool" button opens a form for adding pools for proxying. More details about adding a pool are described in this [instruction.](https://docs.bixbit.io/farm_protect/Farm_Protect_Installation_and_Configuration_Guide.html#instructions-for-adding-your-own-pools-for-proxying)
 2. The table contains basic information about pools:
    - Pool connection - connection type to the pool:  
      - TLS &amp; verified - encrypted connection with server certificate verification.

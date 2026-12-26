@@ -22,8 +22,8 @@ The Devices page is intended for monitoring connected devices and viewing their 
    - Difficulty - total difficulty of all shares.
 5. Selection of displayed devices in the table below; the following display options can be selected in the table:
    - All - display of all devices.
-   - Via Farm Protect - display of devices added through pool proxying. **Instructions for Adding Your Own Pools for Proxying.**
-   - Auto devices - display of devices added through the auto pools feature. I**nstructions for Adding Auto Pools.**
+   - Via Farm Protect - display of devices added through pool proxying. [**Instructions for Adding Your Own Pools for Proxying.**](/farm_protect/Farm_Protect_Installation_and_Configuration_Guide.html#instructions-for-adding-your-own-pools-for-proxying)
+   - Auto devices - display of devices added through the auto pools feature. [I**nstructions for Adding Auto Pools.**](/farm_protect/Farm_Protect_Installation_and_Configuration_Guide.html#instructions-for-adding-auto-pools)
 6. The "Export to CSV" button allows you to export the device table below in CSV format.
 7. Search in the table works by device IP address, pool address, and worker name.
 8. The table contains the following information:

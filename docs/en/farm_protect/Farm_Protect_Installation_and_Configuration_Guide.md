@@ -17,7 +17,7 @@ order: 0
 
 ## **Farm Protect: Starting the Client Side**
 
-In this option, traffic is saved but not encrypted. If your goal is traffic encryption, go straight to the section «Starting the Server Side (XPPS)».
+In this option, traffic is saved but not encrypted. If your goal is traffic encryption, go straight to the section «[Starting the Server Side (XPPS)](/farm_protect/Starting_the_Server_Side_(XPPS).html)».
 
 ### **First Launch**
 
@@ -44,28 +44,28 @@ Examples:
 
 ```powershell
 # Normal launch with default settings
-.\Farm Protect.exe
+.\FarmProtect.exe
 
 # Launch with a separate configuration file
-.\Farm Protect.exe --config "D:\Farm Protect\settings\proxy.conf"
+.\FarmProtect.exe --config "D:\Farm Protect\settings\proxy.conf"
 
 # Launch with a separate log directory
-.\Farm Protect.exe --log-dir "D:\Farm Protect\logs"
+.\FarmProtect.exe --log-dir "D:\Farm Protect\logs"
 
 # Launch the XPPS server (if the EXE is built with the server feature)
-.\Farm Protect.exe --server
+.\FarmProtect.exe --server
 
 # XPPS server with a separate configuration and log directory
-.\Farm Protect.exe --server --config "D:\Farm protect\server.conf" --log-dir "D:\Farm Protect\server-logs"
+.\FarmProtect.exe --server --config "D:\Farm protect\server.conf" --log-dir "D:\Farm Protect\server-logs"
 ```
 
-**Do not pass `--server` for normal proxy mode.** This key switches the program to the server role.
+**Do not pass** `--server` **for normal proxy mode.** This key switches the program to the server role. The detailed purpose of this flag is described in the section. «[Starting the Server Side (XPPS)](/farm_protect/Starting_the_Server_Side_(XPPS).html)»
 
 :::
 
 ### **Instructions for Adding Auto Pools:**
 
-Auto pools are a feature that works only with BiXBiT firmware. It allows you to set the IP address of the client or server proxy in the device settings, after which the device switches to "global proxy" mode. In this mode, the device proxies AMS traffic and all its pools through the specified address. If you do not have BiXBiT firmware or do not have a proxy server, this method is not suitable for you. In this case, proceed to the instruction «Instructions for Adding Pools for Proxying».
+Auto pools are a feature that works only with BiXBiT firmware. It allows you to set the IP address of the client or server proxy in the device settings, after which the device switches to "global proxy" mode. In this mode, the device proxies AMS traffic and all its pools through the specified address. If you do not have BiXBiT firmware or do not have a proxy server, this method is not suitable for you. In this case, proceed to the instruction «[Instructions for Adding Pools for Proxying](/farm_protect/Farm_Protect_Installation_and_Configuration_Guide.html#instructions-for-adding-your-own-pools-for-proxying)».
 
 After specifying the IP address, adding and configuring pools on the device happens automatically. Auto pools are used only for global proxying and are not suitable for direct connection. In essence, they are identical to regular pools except for this limitation. Below is a step-by-step guide to get auto pools working.
 

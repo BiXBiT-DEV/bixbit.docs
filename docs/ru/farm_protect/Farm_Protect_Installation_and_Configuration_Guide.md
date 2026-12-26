@@ -37,29 +37,29 @@ order: 0
 | Ключ | Назначение | Примечания |
 | ----------------------- | -------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------- |
 | `--config <path>` | Использовать указанный файл конфигурации вместо стандартного `proxy.conf` (или `server.conf` в режиме сервера) | Файл читается и записывается приложением. Путь обязателен |
-| `--log-dir <directory>` | Задать каталог файлов журналов | Имеет приоритет над `log_dir` из конфигурации |
-| `--server` | Запустить XPPS-сервер вместо PC proxy | Только для сборки с функцией `server`; использует `server.conf` |
+| `--log-dir <directory>` | Задать каталог файлов логов | Имеет приоритет над `log_dir` из конфигурации |
+| `--server` | Запустить XPPS-сервер вместо клиентской части | Только для сборки с функцией `server`; использует `server.conf` |
 
 Примеры:
 
 ```powershell
 # Обычный запуск с настройками по умолчанию
-.\Farm Protect.exe
+.\FarmProtect.exe
 
 # Запуск с отдельным файлом конфигурации
-.\Farm Protect.exe --config "D:\Farm Protect\settings\proxy.conf"
+.\FarmProtect.exe --config "D:\Farm Protect\settings\proxy.conf"
 
 # Запуск с отдельным каталогом журналов
-.\Farm Protect.exe --log-dir "D:\Farm Protect\logs"
+.\FarmProtect.exe --log-dir "D:\Farm Protect\logs"
 
 # Запуск XPPS-сервера (если EXE собран с функцией server)
-.\Farm Protect.exe --server
+.\FarmProtect.exe --server
 
 # XPPS-сервер с отдельной конфигурацией и каталогом журналов
-.\Farm Protect.exe --server --config "D:\Farm protect\server.conf" --log-dir "D:\Farm Protect\server-logs"
+.\FarmProtect.exe --server --config "D:\Farm protect\server.conf" --log-dir "D:\Farm Protect\server-logs"
 ```
 
-**Не следует передавать `--server` для обычного режима прокси.** Этот ключ переключает программу в серверную роль.
+**Не следует передавать** `--server` **для обычного режима прокси.** Этот ключ переключает программу в серверную роль. Подробное назначение ключа описано в разделе «[Запуск серверной части(XPPS)](/ru/farm_protect/Starting_the_Server_Side_(XPPS).html)».
 
 :::
 
