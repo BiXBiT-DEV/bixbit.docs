@@ -12,7 +12,7 @@ The Pools page is intended for monitoring connected pools and viewing their stat
 
 1. The "Add pool" button opens a form for adding pools for proxying. More details about adding a pool are described in this instruction.
 2. This block contains three buttons. Description from left to right:
-   - Coin selection button - two coins are available: LTC and BTC. When a coin is selected, information is displayed only for that coin.
+   - Coin selection button - when a specific coin is selected, statistics are displayed only for that coin.
    - Notifications button (bell icon) - when clicked, opens a menu with a list of all notifications.
    - Connection instructions button (question mark icon) - when clicked, opens a window with instructions for connecting devices to the program.
 3. Contains 3 main blocks:
