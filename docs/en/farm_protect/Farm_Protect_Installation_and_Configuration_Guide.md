@@ -17,7 +17,7 @@ order: 0
 
 ## **Farm Protect: Starting the Client Side**
 
-In this option, traffic is saved but not encrypted. If your goal is traffic encryption, go straight to the section «Starting the Server Side (XPPS)».
+In this option, traffic is saved but not encrypted. If your goal is traffic encryption, go straight to the section «[Starting the Server Side (XPPS)](/farm_protect/Starting_the_Server_Side_(XPPS).html)».
 
 ### **First Launch**
 
