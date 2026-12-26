@@ -44,22 +44,22 @@ Examples:
 
 ```powershell
 # Normal launch with default settings
-.\Farm Protect.exe
+.\FarmProtect.exe
 
 # Launch with a separate configuration file
-.\Farm Protect.exe --config "D:\Farm Protect\settings\proxy.conf"
+.\FarmProtect.exe --config "D:\Farm Protect\settings\proxy.conf"
 
 # Launch with a separate log directory
-.\Farm Protect.exe --log-dir "D:\Farm Protect\logs"
+.\FarmProtect.exe --log-dir "D:\Farm Protect\logs"
 
 # Launch the XPPS server (if the EXE is built with the server feature)
-.\Farm Protect.exe --server
+.\FarmProtect.exe --server
 
 # XPPS server with a separate configuration and log directory
-.\Farm Protect.exe --server --config "D:\Farm protect\server.conf" --log-dir "D:\Farm Protect\server-logs"
+.\FarmProtect.exe --server --config "D:\Farm protect\server.conf" --log-dir "D:\Farm Protect\server-logs"
 ```
 
-**Do not pass `--server` for normal proxy mode.** This key switches the program to the server role.
+**Do not pass** `--server` **for normal proxy mode.** This key switches the program to the server role. The detailed purpose of this flag is described in the section. «Starting the Server Side (XPPS)»
 
 :::
 
