@@ -14,10 +14,10 @@ Dashboard is the start page of the application. It opens immediately after launc
 
 ![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/dashboard-fp.png)
 
-1. The "Expand analytics" button opens a form offering to connect AMS and describing its advantages. 
+1. The "Expand analytics" button opens a form offering to connect AMS and describing its advantages.
 2. The "Optimize performance" button opens a form offering to install our firmware for your devices.
 3. This block contains three buttons. Description from left to right:
-   - Coin selection button - two coins are available: LTC and BTC. When a coin is selected, statistics are displayed only for that coin.
+   - Coin selection button - when a specific coin is selected, statistics are displayed only for that coin.
    - Notifications button (bell icon) - when clicked, opens a menu with a list of all notifications.
    - Connection instructions button (question mark icon) - when clicked, opens a window with instructions for connecting devices to the program.
 4. This section contains 3 main blocks:
