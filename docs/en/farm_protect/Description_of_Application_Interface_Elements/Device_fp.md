@@ -13,7 +13,7 @@ The Devices page is intended for monitoring connected devices and viewing their 
 1. The "Expand analytics" button opens a form offering to connect AMS and describing its advantages.
 2. The "Optimize performance" button opens a form offering to install our firmware for your devices.
 3. This block contains three buttons. Description from left to right:
-   - Coin selection button - two coins are available: LTC and BTC. When a coin is selected, statistics are displayed only for that coin.
+   - Coin selection button - when a specific coin is selected, statistics are displayed only for that coin.
    - Notifications button (bell icon) - when clicked, opens a menu with a list of all notifications.
    - Connection instructions button (question mark icon) - when clicked, opens a window with instructions for connecting devices to the program.
 4. Contains 3 main blocks:
