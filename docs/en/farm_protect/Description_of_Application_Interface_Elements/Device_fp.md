@@ -4,7 +4,7 @@ seoTitle: Farm protect | Devices Farm protect | BiXBiT Docs
 description: >-
   The Devices page is intended for monitoring connected devices and viewing
   their main operating parameters.
-order: 0
+order: 2
 ---
 The Devices page is intended for monitoring connected devices and viewing their main operating parameters.
 
