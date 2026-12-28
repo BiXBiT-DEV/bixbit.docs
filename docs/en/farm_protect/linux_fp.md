@@ -4,7 +4,7 @@ seoTitle: >-
   Farm protect | Linux | Running Farm Protect and the XPPS Server on Linux |
   BiXBiT Docs
 description: Running Farm Protect and the XPPS Server on Linux
-order: 0
+order: 5
 ---
 # Running Farm Protect and the XPPS Server on Linux
 

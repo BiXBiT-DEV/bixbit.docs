@@ -4,7 +4,7 @@ seoTitle: Farm protect | Settings farm protect | BiXBiT Docs
 description: >-
   This section is intended for configuring the program: managing pools,
   configuring XPPS connections, and checking for updates.
-order: 0
+order: 5
 ---
 # Settings Section
 

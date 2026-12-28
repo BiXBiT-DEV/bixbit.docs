@@ -2,7 +2,7 @@
 title: Diagnostics and typical scenarios
 seoTitle: Farm protect | Diagnostics and typical scenarios Farm protect | BiXBiT Docs
 description: Diagnostics and typical scenarios Farm protect
-order: 0
+order: 6
 ---
 # Diagnostics and Typical Scenarios
 

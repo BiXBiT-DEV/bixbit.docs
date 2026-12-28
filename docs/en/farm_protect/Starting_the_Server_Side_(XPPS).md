@@ -8,7 +8,7 @@ description: >-
   of traffic theft during transmission from the client to the server. If you use
   a TLS pool and BiXBiT firmware on the device, traffic will be fully encrypted
   along the entire path, from the device to the pool.
-order: 0
+order: 4
 ---
 # Starting the Server Side (XPPS)
 
