@@ -8,7 +8,7 @@ description: >-
   Dashboard is the start page of the application. It opens immediately after
   launch and shows summary information about the current state of the program
   and connected devices.
-order: 0
+order: 1
 ---
 Dashboard is the start page of the application. It opens immediately after launch and shows summary information about the current state of the program and connected devices.
 
