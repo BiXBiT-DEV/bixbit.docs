@@ -2,7 +2,7 @@
 title: Элементы меню
 seoTitle: Farm protect | Элементы меню Farm protect | BiXBiT Docs
 description: Описание элементов меню программы Farm protect
-order: 0
+order: 6
 ---
 Описание элементов меню программы Farm protect
 
