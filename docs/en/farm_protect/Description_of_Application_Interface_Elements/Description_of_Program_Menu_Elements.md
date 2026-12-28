@@ -2,7 +2,7 @@
 title: Farm Protect menu elements
 seoTitle: Farm protect | Farm Protect menu elements | BiXBiT Docs
 description: Description of Farm Protect menu elements
-order: 0
+order: 6
 ---
 Description of Farm Protect menu elements
 
