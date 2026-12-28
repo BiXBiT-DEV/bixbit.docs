@@ -2,7 +2,7 @@
 title: Первичная настройка и конфигурация
 seoTitle: Farm protect | Первичная настройка и конфигурация Farm protect| BiXBiT Docs
 description: Первичная настройка и конфигурация программы Farm protect
-order: 0
+order: 1
 ---
 # Первичная настройка и конфигурация
 
