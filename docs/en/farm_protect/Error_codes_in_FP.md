@@ -6,7 +6,7 @@ seoTitle: Farm protect | Error codes Farm protect | BiXBiT Docs
 description: >-
   Description and recommendations for errors that may occur when working with
   Farm Protect
-order: 0
+order: 7
 ---
 # Description and recommendations for errors that may occur when working with Farm Protect
 
