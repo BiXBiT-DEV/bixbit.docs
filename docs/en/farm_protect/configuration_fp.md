@@ -8,18 +8,18 @@ order: 1
 
 ## Registration Form and Connection Type Selection
 
-When you launch the client side for the first time, a registration form opens. In addition to the email field, it has a **Connection** field. Here you can immediately select the connection type that all Farm Protect traffic will go through.
+On the first launch of the client side, the registration form opens. In addition to the email field, it contains a **"Connection"** field. There you can immediately select the connection type through which all Farm Protect traffic will be routed.
 
 This matters on first launch: in some cases, registration may fail if the selected connection type does not work for you.
 
-There are three connection types:
+Three connection methods are available:
 
-1. **Without a remote server (direct).** The connection goes directly through pools.
-2. **BiXBiT servers.** Our own servers. If selected, all traffic goes through them. Note that this method may charge a usage fee, similar to the dev fee in our firmware. The fee is charged from devices connected to Farm Protect.
-3. **Custom server.** Use your own server. After selecting it, you will be asked to enter the server URL, login, and password.
+1. **Without a remote server (direct).** The connection goes directly to the BiXBiT authorization server.
+2. **BiXBiT proxy servers.** Our own servers through which traffic is routed to the authorization server. If you select this connection type, all Farm Protect traffic will pass through them, including after signing in to Farm Protect. Note that using this method may incur a fee based on the dev fee principle in our firmware. The fee is charged for devices connected to Farm Protect. If necessary, these servers can be disabled or changed after signing in to Farm Protect. See the note below for details.
+3. **Custom server.** Select your server through which the connection to the authorization server and subsequent traffic after signing in to Farm Protect will go. After selecting this option, specify the server URL, login, and password.
 
 ::: info
-**Note!** After registration, once you log in to Farm Protect, you can change the connection type. To do this, go to **Settings -> Remote servers**, find the server in the table, and either delete it (trash can icon) or edit it (pencil icon). You can also add multiple remote servers. The higher a server is in the table, the higher its priority.
+**Note!** After registration and signing in to Farm Protect, the connection type can be changed. To do this, go to **Settings → Remote servers**, find the server in the table, and delete it (trash icon) or edit it (pencil icon). You can also add multiple remote servers. The higher the server in the table, the higher its priority.
 :::
 
 ## `proxy.conf` File
