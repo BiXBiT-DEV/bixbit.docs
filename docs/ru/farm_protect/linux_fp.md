@@ -4,7 +4,7 @@ seoTitle: >-
   Farm protect | Linux | Запуск Farm protect и XPPS-сервера в Linux | BiXBiT
   Docs
 description: Запуск Farm protect и XPPS-сервера в Linux
-order: 0
+order: 5
 ---
 # Запуск Farm protect и XPPS-сервера в Linux
 
