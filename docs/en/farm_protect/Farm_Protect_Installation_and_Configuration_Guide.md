@@ -26,7 +26,7 @@ In this option, traffic is saved but not encrypted. If your goal is traffic encr
 **Step 2:** Launch the program. You will be prompted to enter an email to register an account and review the privacy policy. Review the policy and check the consent checkbox. Then enter your email and click the "Send verification code" button. A confirmation code will be sent to your email. Enter it in the "Verification code" field and click the registration confirmation button.
 
 ::: info     
-***Note!** At this stage you can also immediately select the desired connection type. If you are not yet sure about your choice, leave the "Connection" field at default.*  
+***Note!** At this stage you can also immediately select the desired connection type. If you are not yet sure about your choice, leave the "Connection" field at default.* More details about this field are described [here.](/farm_protect/configuration_fp.html#registration-form-and-connection-type-selection)  
 ::: 
 
 ::: info  
