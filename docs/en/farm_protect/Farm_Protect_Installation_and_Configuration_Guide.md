@@ -4,7 +4,7 @@ seoTitle: >-
   Farm protect | Instructions for Installing and Configuring the Client Side of
   Farm Protect | BiXBiT Docs
 description: Instructions for Installing and Configuring the Client Side of Farm Protect
-order: 0
+order: 3
 ---
 # Instructions for Installing and Configuring the Client Side of Farm Protect
 
