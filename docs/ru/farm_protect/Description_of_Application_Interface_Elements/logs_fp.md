@@ -4,7 +4,7 @@ seoTitle: Farm protect | Логи farm protect | BiXBiT Docs
 description: >-
   Данная страница предназначена для просмотра и скачивания логов программы Farm
   protect.
-order: 0
+order: 4
 ---
 Данная страница предназначена для просмотра и скачивания логов программы.
 
