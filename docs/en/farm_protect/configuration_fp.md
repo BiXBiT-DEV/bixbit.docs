@@ -6,6 +6,22 @@ order: 1
 ---
 # Initial Setup and Configuration
 
+## Registration Form and Connection Type Selection
+
+When you launch the client side for the first time, a registration form opens. In addition to the email field, it has a **Connection** field. Here you can immediately select the connection type that all Farm Protect traffic will go through.
+
+This matters on first launch: in some cases, registration may fail if the selected connection type does not work for you.
+
+There are three connection types:
+
+1. **Without a remote server (direct).** The connection goes directly through pools.
+2. **BiXBiT servers.** Our own servers. If selected, all traffic goes through them. Note that this method may charge a usage fee, similar to the dev fee in our firmware. The fee is charged from devices connected to Farm Protect.
+3. **Custom server.** Use your own server. After selecting it, you will be asked to enter the server URL, login, and password.
+
+::: info
+**Note!** After registration, once you log in to Farm Protect, you can change the connection type. To do this, go to **Settings -> Remote servers**, find the server in the table, and either delete it (trash can icon) or edit it (pencil icon). You can also add multiple remote servers. The higher a server is in the table, the higher its priority.
+:::
+
 ## `proxy.conf` File
 
 The configuration is stored in JSON. If the file is missing or empty, the application creates the default configuration. On startup, the file is read, normalized, and written back. Therefore, the Windows account needs write permissions.
