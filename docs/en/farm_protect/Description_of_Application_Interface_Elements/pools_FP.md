@@ -4,7 +4,7 @@ seoTitle: Farm protect | Pools Farm protect | BiXBiT Docs
 description: >-
   The Pools page is intended for monitoring connected pools and viewing their
   status, hashrate statistics, shares, and difficulty.
-order: 0
+order: 3
 ---
 The Pools page is intended for monitoring connected pools and viewing their status, hashrate statistics, shares, and difficulty.
 
