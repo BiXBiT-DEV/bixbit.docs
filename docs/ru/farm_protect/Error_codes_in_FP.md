@@ -4,7 +4,7 @@ title: >-
   Protect
 seoTitle: Farm protect | Ошибки Farm protect | BiXBiT Docs
 description: Ошибки в консоли и в логах Farm protect
-order: 0
+order: 7
 ---
 # Описание и рекомендации по ошибкам, которые могут возникнуть при работе с Farm Protect
 
