@@ -2,7 +2,7 @@
 title: Диагностика и типовые сценарии
 seoTitle: Farm protect | Диагностика и типовые сценарии Farm protect | BiXBiT Docs
 description: Диагностика и типовые сценарии Farm protect
-order: 0
+order: 6
 ---
 # Диагностика и типовые сценарии
 
