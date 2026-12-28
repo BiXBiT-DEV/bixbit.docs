@@ -2,7 +2,7 @@
 title: Logs section
 seoTitle: Farm protect | Logs farm protect | BiXBiT Docs
 description: This page is intended for viewing and downloading program logs.
-order: 0
+order: 4
 ---
 This page is intended for viewing and downloading program logs.
 
