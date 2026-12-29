@@ -194,7 +194,7 @@ On this tab, you can flash the power supply firmware and disable the power suppl
 
 ![Whatsminer PSU Control tab: PSU firmware info, Upgrade PSU Firmware and Enable/Disable Power Fan buttons for immersion](/images/image-62.png)
 
-More details can be found [here](https://bixbit-dev.github.io/bixbit.docs/ru/Additional%20instructions/Preparation%20for%20immersion%20cooling.html#%D0%BE%D1%82%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B8-%D0%B2%D0%B5%D0%BD%D1%82%D0%B8%D0%BB%D1%8F%D1%82%D0%BE%D1%80%D0%BE%D0%B2-%D0%B1%D0%BB%D0%BE%D0%BA%D0%B0-%D0%BF%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D1%8F).
+More details can be found [here](/additional_instructions/preparation_for_immersion_cooling.html#disabling-power-supply-fan-checks).
 
 ### Boards Tab
 

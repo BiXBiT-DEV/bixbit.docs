@@ -100,7 +100,7 @@ Open the device's web interface.
 
 ##### Option 2: Updating PSU Firmware Using the Air To Liquid Tool Utility
 
-- Go to [BiXBiT](https://bixbit.tech/ru).
+- Go to [BiXBiT](https://bixbit.io/en).
 - In the page header, select the "Firmware" section, and in the "WhatsPower Firmware" subsection, click on the corresponding power supply model for your miner.
   ![BiXBiT website Firmware menu with the WhatsPower PSU firmware list: p222b, p222c, p221c, p21D, p21](/images/image-43.png)
 - The archive download will begin. Once the download is complete, extract the internal file with the **.bin** extension from the archive.

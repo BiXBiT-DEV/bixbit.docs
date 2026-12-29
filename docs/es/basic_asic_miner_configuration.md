@@ -25,13 +25,13 @@ El dispositivo no dispone de módulo de comunicación inalámbrica y requiere un
 ### Para dispositivos Whatsminer:
 
 - **WhatsMinerTool.** Puede descargar la última versión de WhatsMinerTool desde: [WhatsMinerTool](https://www.whatsminer.com/src/views/firmware-download.html#Tool). El uso de versiones obsoletas puede provocar que la instalación del firmware no se complete correctamente.
-- **Firmware BiXBiT** correspondiente a su dispositivo [Whatsminer](https://bixbit.tech/ru/firmwares#firmware-whatsminer).
+- **Firmware BiXBiT** correspondiente a su dispositivo [Whatsminer](https://bixbit.io/es/firmwares#firmware-whatsminer).
 - Cualquier navegador de Internet.
 
 ### Para dispositivos Antminer:
 
 - **BTC Tools.** Puede descargar la última versión de BTC Tools desde: [https://btc-tools.org/](https://btc-tools.org/)
-- **Firmware BiXBiT** correspondiente a su dispositivo [Antminer](https://bixbit.tech/ru/firmwares#firmware-antminer).
+- **Firmware BiXBiT** correspondiente a su dispositivo [Antminer](https://bixbit.io/es/firmwares#firmware-antminer).
 - **IPReporter.exe**. Para los casos en que no conozca la dirección IP del dispositivo: [IP Reporter.zip](https://assets-product.bitmain.com.cn/shop-product-s3/firmware/IP%20Reporter.zip)
 - Cualquier navegador de Internet.
 
@@ -155,7 +155,7 @@ Puede cambiar la dirección IP del dispositivo o elegir otro método de asignaci
 
 Este método es adecuado para dispositivos con firmware de fábrica y con firmware BiXBiT.
 
-- Abra la **dirección IP del minero** en su navegador (por ejemplo, [https://192.168.88.96](https://192.168.88.96)) e introduzca el **usuario** / la **contraseña** configurados en el dispositivo (por defecto, **admin** / **admin**).
+- Abra la **dirección IP del minero** en su navegador (por ejemplo, `https://192.168.88.96`) e introduzca el **usuario** / la **contraseña** configurados en el dispositivo (por defecto, **admin** / **admin**).
 - Vaya a la sección ① **Configuration** > **Miner Configuration**, pestaña **Pool**.
 - Para configurar el pool, en el menú desplegable de **Pool 1** ②, seleccione **--custom--**.
 En lugar del menú desplegable aparecerá un campo de entrada.

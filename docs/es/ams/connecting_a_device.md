@@ -10,7 +10,7 @@ order: 0
 
 Para conectar dispositivos a AMS, primero debe realizar los siguientes pasos:
 
-- Registre una cuenta en el sitio web [ams.bixbit.io](http://ams.bixbit.io)
+- Registre una cuenta en el sitio web [ams.bixbit.io](https://ams.bixbit.io)
 - Cree un **Workspace** en su cuenta personal de AMS
 - En el espacio creado, vaya a la pestaña "**Workspace**"
 - Copie la **API key**. Esta clave se utilizará más adelante para conectar los dispositivos.

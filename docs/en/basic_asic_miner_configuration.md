@@ -25,13 +25,13 @@ The device does not have a wireless communication module and requires an Etherne
 ### For Whatsminer Devices:
 
 - **WhatsMinerTool.** You can download the latest version of WhatsMinerTool from: [WhatsMinerTool](https://www.whatsminer.com/src/views/firmware-download.html#Tool). Using outdated versions may result in unsuccessful firmware installation.
-- **BiXBiT firmware** corresponding to your [Whatsminer](https://bixbit.tech/ru/firmwares#firmware-whatsminer) device.
+- **BiXBiT firmware** corresponding to your [Whatsminer](https://bixbit.io/en/firmwares#firmware-whatsminer) device.
 - Any Internet browser.
 
 ### For Antminer Devices:
 
 - **BTC Tools.** You can download the latest version of BTC Tools from: [https://btc-tools.org/](https://btc-tools.org/)
-- **BiXBiT firmware** corresponding to your [Antminer](https://bixbit.tech/ru/firmwares#firmware-antminer) device.
+- **BiXBiT firmware** corresponding to your [Antminer](https://bixbit.io/en/firmwares#firmware-antminer) device.
 - **IPReporter.exe**. For cases when you do not know the device's IP address: [IP Reporter.zip](https://assets-product.bitmain.com.cn/shop-product-s3/firmware/IP%20Reporter.zip)
 - Any Internet browser.
 
@@ -98,7 +98,7 @@ The button will change its name to "**Monitoring**", the scan will start, and af
 
 To get started, you need to determine the **IP address** of the ASIC miner assigned by the router/modem. To do this:
 
-1. Go to the link ​[BITMAIN Shop](https://service.bitmain.com/support/download), in the two dropdown lists select **Others** ① and **IP-reporter** ②. Then download the [IP Reporter.zip](http://Reporter.zip) archive by clicking the **Download** button ③.
+1. Go to the link ​[BITMAIN Shop](https://service.bitmain.com/support/download), in the two dropdown lists select **Others** ① and **IP-reporter** ②. Then download the [IP Reporter.zip](https://assets-product.bitmain.com.cn/shop-product-s3/firmware/IP%20Reporter.zip) archive by clicking the **Download** button ③.
   ![Bitmain Firmware List page](/images/image-19.png)
 2. Run the **IPReporter.exe** utility.
   ![Bitmain IP Reporter window](/images/image-20.png)
@@ -155,7 +155,7 @@ You can change the device's IP address or choose a different IP assignment metho
 
 This method is suitable for devices with stock firmware and BiXBiT firmware.
 
-- Open the **miner's IP address** in your browser (e.g., [https://192.168.88.96](https://192.168.88.96)) and enter the **username** / **password** set on the device (default is **admin** / **admin**).
+- Open the **miner's IP address** in your browser (e.g., `https://192.168.88.96`) and enter the **username** / **password** set on the device (default is **admin** / **admin**).
 - Go to section ① **Configuration** > **Miner Configuration**, tab **Pool**.
 - To set up the pool, in the dropdown menu for **Pool 1** ②, select **--custom--**.
 An input field will appear instead of the dropdown menu.

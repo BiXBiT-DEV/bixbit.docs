@@ -96,7 +96,7 @@ order: 0
 
 Для начала работы вам потребуется определить **IP-адрес** ASIC-майнера, полученный от роутера/модема. Для этого:
 
-1. Перейдите по ссылке ​[BITMAIN Shop](https://service.bitmain.com/support/download) в двух впадающих списках выберите **Others** ① и **IP-reporter** ②. Затем скачайте архив [IP Reporter.zip](http://Reporter.zip) нажав на кнопку **Download** ③
+1. Перейдите по ссылке ​[BITMAIN Shop](https://service.bitmain.com/support/download) в двух впадающих списках выберите **Others** ① и **IP-reporter** ②. Затем скачайте архив [IP Reporter.zip](https://assets-product.bitmain.com.cn/shop-product-s3/firmware/IP%20Reporter.zip) нажав на кнопку **Download** ③
   ![Страница Firmware List Bitmain: выбраны Others (1) и IP-reporter (2), кнопка Download (3) для архива IP Reporter.zip](/images/image-19.png)
 2. Запустите утилиту **IPReporter.exe.**
   ![Окно Bitmain IP Reporter: поля Shelf, Step и Position и кнопка Start](/images/image-20.png)
@@ -154,7 +154,7 @@ order: 0
 
 Данный способ подходит для устройств на заводской прошивке и на прошивке BiXBiT
 
-- Откройте в браузере **IP адрес майнера** (например, [https://192.168.88.96](https://192.168.88.96)) и введите установленный на устройстве **логин** / **пароль** (по умолчанию - **admin** / **admin**)
+- Откройте в браузере **IP адрес майнера** (например, `https://192.168.88.96`) и введите установленный на устройстве **логин** / **пароль** (по умолчанию - **admin** / **admin**)
 - Перейдите в раздел ① **Configuration** > **Miner Configuration**, вкладка **Pool** 
 - Для установки пула в выпадающем меню **Pool 1** ②**** выберите **--custom--**  
 Вместо выпадающего меню появится поле ввода.

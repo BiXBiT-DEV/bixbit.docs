@@ -2,16 +2,19 @@ import { existsSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { defineConfig } from "vitepress";
+import { getPublicImageDimensions } from "./imageDimensions";
+import { buildPageJsonLd, getGitLastmod, serializeJsonLd } from "./jsonld";
 import { navEn, navEs, navRu, withLocalizedSidebar } from "./sidebar";
+import { generateDistWebpImages, getWebpSrcIfLocalImage } from "./webp";
 
 const base = "/";
 const siteUrl = "https://docs.bixbit.io";
 const docsRoot = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 
 const locales = [
-  { code: "en", dir: "en", hreflang: "en", ogLocale: "en_US", urlPrefix: "" },
-  { code: "ru", dir: "ru", hreflang: "ru", ogLocale: "ru_RU", urlPrefix: "ru/" },
-  { code: "es", dir: "es", hreflang: "es", ogLocale: "es_ES", urlPrefix: "es/" },
+  { code: "en", dir: "en", hreflang: "en", ogLocale: "en_US", urlPrefix: "", defaultOgImage: "/images/og-docs.png" },
+  { code: "ru", dir: "ru", hreflang: "ru", ogLocale: "ru_RU", urlPrefix: "ru/", defaultOgImage: "/images/og-docs-ru.png" },
+  { code: "es", dir: "es", hreflang: "es", ogLocale: "es_ES", urlPrefix: "es/", defaultOgImage: "/images/og-docs-es.png" },
 ] as const;
 
 type LocaleCode = (typeof locales)[number]["code"];
@@ -81,6 +84,54 @@ function getAlternateLinks(relativePath: string) {
   }
 
   return links;
+}
+
+function getSitemapUrlToSourcePath(url: string) {
+  const cleanUrl = url.replace(/^\/+/, "");
+  let locale: LocaleCode = "en";
+  let rest = cleanUrl;
+
+  if (cleanUrl.startsWith("ru/")) {
+    locale = "ru";
+    rest = cleanUrl.slice(3);
+  } else if (cleanUrl.startsWith("es/")) {
+    locale = "es";
+    rest = cleanUrl.slice(3);
+  }
+
+  const sharedPagePath =
+    rest === "" || rest.endsWith("/")
+      ? `${rest}index.md`
+      : rest.endsWith(".html")
+        ? rest.replace(/\.html$/, ".md")
+        : `${rest}.md`;
+
+  return {
+    locale,
+    sharedPagePath,
+    filePath: resolve(docsRoot, locale, sharedPagePath),
+  };
+}
+
+function getSitemapAlternateLinks(sharedPagePath: string) {
+  const links: { url: string; lang: string }[] = [];
+
+  for (const locale of locales) {
+    if (!localePageExists(locale.code, sharedPagePath)) continue;
+    links.push({
+      lang: locale.hreflang,
+      url: getLocalizedUrl(locale.code, sharedPagePath),
+    });
+  }
+
+  if (localePageExists("en", sharedPagePath)) {
+    links.push({
+      lang: "x-default",
+      url: getLocalizedUrl("en", sharedPagePath),
+    });
+  }
+
+  return links.length > 0 ? links : undefined;
 }
 
 const localSearchOptions = {
@@ -160,13 +211,42 @@ const localSearchOptions = {
 export default defineConfig(
   withLocalizedSidebar({
     base,
+    vite: {
+      resolve: {
+        alias: [
+          {
+            find: /^.*\/VPSidebarItem\.vue$/,
+            replacement: fileURLToPath(new URL("./theme/components/VPSidebarItem.vue", import.meta.url)),
+          },
+        ],
+      },
+    },
+    async buildEnd(siteConfig) {
+      await generateDistWebpImages(siteConfig.outDir);
+    },
     sitemap: {
       hostname: siteUrl,
-      transformItems: (items) => items.filter((item) => !/(^|\/)docs(\.html)?\/?$/.test(item.url)),
+      transformItems: (items) =>
+        items
+          .filter((item) => !/(^|\/)docs(\.html)?\/?$/.test(item.url))
+          .map((item) => {
+            const { sharedPagePath, filePath } = getSitemapUrlToSourcePath(item.url);
+            const lastmod = getGitLastmod(docsRoot, filePath);
+            const links = getSitemapAlternateLinks(sharedPagePath);
+            return {
+              ...item,
+              ...(lastmod ? { lastmod } : {}),
+              ...(links ? { links } : {}),
+            };
+          }),
     },
     rewrites: (id) => (id.startsWith("en/") ? id.slice(3) : id),
     transformPageData(pageData) {
       const seoTitle = typeof pageData.frontmatter.seoTitle === "string" ? pageData.frontmatter.seoTitle.trim() : "";
+      const pageHeading =
+        (typeof pageData.frontmatter.title === "string" && pageData.frontmatter.title.trim()) ||
+        pageData.title ||
+        seoTitle;
       const title = seoTitle || pageData.title;
       const description = pageData.description;
       const ogImage = pageData.frontmatter.ogImage;
@@ -179,22 +259,58 @@ export default defineConfig(
         pageData.titleTemplate = ":title";
       }
 
+      const sharedPagePath = getSharedPagePath(pageData.relativePath);
+      const isSectionOrHome = sharedPagePath === "index.md" || sharedPagePath.endsWith("/index.md");
+      const ogType = isSectionOrHome ? "website" : "article";
+      const defaultOgImage = locales.find((item) => item.code === locale)?.defaultOgImage ?? "/images/og-docs.png";
+      const resolvedOgImage =
+        typeof ogImage === "string" && ogImage.trim() ? ogImage.trim() : defaultOgImage;
+      const ogImageUrl = getAbsoluteUrl(resolvedOgImage);
+      const ogImageDims = getPublicImageDimensions(docsRoot, resolvedOgImage);
+
       pageData.frontmatter.head ??= [];
       pageData.frontmatter.head.push(
         ["link", { rel: "canonical", href: canonical }],
         ...getAlternateLinks(pageData.relativePath),
+        ["meta", { property: "og:site_name", content: "BiXBiT Docs" }],
         ["meta", { property: "og:title", content: title }],
         ["meta", { property: "og:url", content: canonical }],
-        ["meta", { property: "og:type", content: "website" }],
+        ["meta", { property: "og:type", content: ogType }],
         ["meta", { property: "og:locale", content: ogLocale }],
+        ["meta", { property: "og:image", content: ogImageUrl }],
+        ["meta", { property: "og:image:alt", content: title || "BiXBiT Docs" }],
+        ["meta", { name: "twitter:card", content: "summary_large_image" }],
+        ["meta", { name: "twitter:title", content: title }],
+        ["meta", { name: "twitter:image", content: ogImageUrl }],
       );
 
-      if (description) {
-        pageData.frontmatter.head.push(["meta", { property: "og:description", content: description }]);
+      if (ogImageDims) {
+        pageData.frontmatter.head.push(
+          ["meta", { property: "og:image:width", content: String(ogImageDims.width) }],
+          ["meta", { property: "og:image:height", content: String(ogImageDims.height) }],
+        );
       }
 
-      if (typeof ogImage === "string" && ogImage) {
-        pageData.frontmatter.head.push(["meta", { property: "og:image", content: getAbsoluteUrl(ogImage) }]);
+      if (description) {
+        pageData.frontmatter.head.push(
+          ["meta", { property: "og:description", content: description }],
+          ["meta", { name: "twitter:description", content: description }],
+        );
+      }
+
+      const jsonLd = buildPageJsonLd({
+        docsRoot,
+        siteUrl,
+        relativePath: pageData.relativePath,
+        locale,
+        canonical,
+        title: pageHeading,
+        description: description || undefined,
+        frontmatter: pageData.frontmatter,
+      });
+
+      if (jsonLd) {
+        pageData.frontmatter.head.push(["script", { type: "application/ld+json" }, serializeJsonLd(jsonLd)]);
       }
     },
     head: [
@@ -203,6 +319,9 @@ export default defineConfig(
       ["link", { rel: "mask-icon", href: `${base}images/logo.svg`, color: "#d9017a" }],
     ],
     markdown: {
+      image: {
+        lazyLoading: true,
+      },
       config(md) {
         md.inline.ruler.before("emphasis", "underline", (state, silent) => {
           const match = /^\+\+(.+?)\+\+/.exec(state.src.slice(state.pos));
@@ -214,6 +333,35 @@ export default defineConfig(
           state.pos += match[0].length;
           return true;
         });
+
+        const defaultImageRender =
+          md.renderer.rules.image ??
+          ((tokens, idx, options, _env, self) => self.renderToken(tokens, idx, options));
+
+        md.renderer.rules.image = (tokens, idx, options, env, self) => {
+          const token = tokens[idx];
+          const src = token.attrGet("src") ?? "";
+          if (!token.attrGet("loading")) token.attrSet("loading", "lazy");
+          if (!token.attrGet("decoding")) token.attrSet("decoding", "async");
+
+          if (!token.attrGet("width") && !token.attrGet("height")) {
+            const dims = getPublicImageDimensions(docsRoot, src, 1600);
+            if (dims) {
+              token.attrSet("width", String(dims.width));
+              token.attrSet("height", String(dims.height));
+            }
+          }
+
+          const imgHtml = defaultImageRender(tokens, idx, options, env, self);
+          if (process.argv.includes("build")) {
+            const webpSrc = getWebpSrcIfLocalImage(docsRoot, src);
+            if (webpSrc) {
+              const escapedWebpSrc = webpSrc.replace(/\\/g, "\\\\").replace(/'/g, "\\'").replace(/"/g, "&quot;");
+              return `<picture><source :srcset="'${escapedWebpSrc}'" type="image/webp">${imgHtml}</picture>`;
+            }
+          }
+          return imgHtml;
+        };
       },
     },
     themeConfig: {

@@ -12,7 +12,7 @@ withDefaults(
 </script>
 
 <template>
-  <a href="https://bixbit.io" class="back-button-desktop" type="button">
+  <a href="https://bixbit.io/en" class="back-button-desktop" type="button">
     <span class="back-button-desktop__icon">
       <slot name="icon">
         <ChevronLeftIcon class="back-button-desktop__icon" />
