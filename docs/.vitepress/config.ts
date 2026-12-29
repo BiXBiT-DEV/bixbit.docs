@@ -2,6 +2,7 @@ import { existsSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { defineConfig } from "vitepress";
+import llmstxt from "vitepress-plugin-llms";
 import { getPublicImageDimensions } from "./imageDimensions";
 import { buildPageJsonLd, getGitLastmod, serializeJsonLd } from "./jsonld";
 import { navEn, navEs, navRu, withLocalizedSidebar } from "./sidebar";
@@ -212,6 +213,30 @@ export default defineConfig(
   withLocalizedSidebar({
     base,
     vite: {
+      plugins: [
+        llmstxt({
+          workDir: "en",
+          baseUrl: siteUrl,
+          title: "BiXBiT Docs",
+          description:
+            "BiXBiT documentation for Antminer and Whatsminer: firmware installation and updates, overclocking, immersion cooling, SD card flashing, error codes, AMS, and Farm Protect.",
+          ignoreFiles: ["docs.md", "**/docs.md"],
+          sidebar: (configSidebar) => {
+            if (!configSidebar || Array.isArray(configSidebar)) return configSidebar;
+            const enSidebar = configSidebar["/"];
+            if (!enSidebar) return configSidebar;
+            const addLeadingSlash = (items: typeof enSidebar.items): typeof enSidebar.items =>
+              items.map((item) => ({
+                ...item,
+                ...(item.link ? { link: `/${item.link.replace(/^\/+/, "")}` } : {}),
+                ...(item.items ? { items: addLeadingSlash(item.items) } : {}),
+              }));
+            return Array.isArray(enSidebar)
+              ? { "/": addLeadingSlash(enSidebar) }
+              : { "/": { ...enSidebar, items: addLeadingSlash(enSidebar.items) } };
+          },
+        }),
+      ],
       resolve: {
         alias: [
           {

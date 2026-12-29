@@ -36,11 +36,19 @@ content:
       - name: seoTitle
         label: SEO-заголовок
         type: string
-        description: Заголовок вкладки и поисковой выдачи. Если пусто — используется поле «Заголовок».
+        description: Заголовок вкладки и поисковой выдачи (рекомендуется до 65 символов). Если пусто — используется поле «Заголовок».
       - name: description
         label: SEO-описание
-        type: string
+        type: text
         description: Кратко опишите содержание страницы для поисковой выдачи (до 160 символов).
+        options:
+          maxlength: 160
+      - name: abstract
+        label: Короткий ответ (AEO / JSON-LD)
+        type: text
+        description: Прямой ответ на главный вопрос страницы в 2–3 предложениях. Передаётся в TechArticle.abstract для поиска и ИИ-ассистентов.
+        options:
+          maxlength: 500
       - name: ogImage
         label: Изображение для предпросмотра
         type: string
@@ -81,11 +89,19 @@ content:
       - name: seoTitle
         label: SEO title
         type: string
-        description: Browser tab and search result title. If empty, the Title field is used.
+        description: Browser tab and search result title (recommended up to 65 characters). If empty, the Title field is used.
       - name: description
         label: SEO description
-        type: string
+        type: text
         description: Briefly describe the page for search results (up to 160 characters).
+        options:
+          maxlength: 160
+      - name: abstract
+        label: Direct answer (AEO / JSON-LD)
+        type: text
+        description: Concise 2–3 sentence direct answer to the page's main query. Used in TechArticle.abstract for search engines and AI assistants.
+        options:
+          maxlength: 500
       - name: ogImage
         label: Social preview image
         type: string
@@ -126,11 +142,19 @@ content:
       - name: seoTitle
         label: Título SEO
         type: string
-        description: Título de la pestaña del navegador y de los resultados de búsqueda. Si está vacío, se usa el campo Título.
+        description: Título de la pestaña del navegador y de los resultados de búsqueda (recomendado hasta 65 caracteres). Si está vacío, se usa el campo Título.
       - name: description
         label: Descripción SEO
-        type: string
+        type: text
         description: Describe brevemente la página para los resultados de búsqueda (hasta 160 caracteres).
+        options:
+          maxlength: 160
+      - name: abstract
+        label: Respuesta directa (AEO / JSON-LD)
+        type: text
+        description: Respuesta directa en 2–3 frases a la consulta principal de la página. Se usa en TechArticle.abstract para buscadores y asistentes de IA.
+        options:
+          maxlength: 500
       - name: ogImage
         label: Imagen de vista previa
         type: string

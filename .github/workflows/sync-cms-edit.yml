@@ -1,0 +1,44 @@
+name: Sync main to cms-edit
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-cms-edit
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: Merge main into cms-edit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git fetch origin main cms-edit
+          git checkout -B cms-edit origin/cms-edit
+
+          if git merge-base --is-ancestor origin/main HEAD; then
+            echo "cms-edit is already up to date with main."
+            exit 0
+          fi
+
+          if git merge --no-edit origin/main; then
+            git push origin cms-edit
+            echo "Successfully synced main into cms-edit."
+          else
+            git merge --abort || true
+            echo "::error::Merge conflict while syncing main into cms-edit. Resolve manually."
+            exit 1
+          fi
