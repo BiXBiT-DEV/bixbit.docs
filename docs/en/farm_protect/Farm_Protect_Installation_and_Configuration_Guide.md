@@ -44,10 +44,6 @@ Three connection methods are available:
 **Note!** After registration and signing in to Farm Protect, the connection type can be changed. To do this, go to **Settings → Remote servers**, find the server in the table, and delete it (trash icon) or edit it (pencil icon). You can also add multiple remote servers. The higher the server in the table, the higher its priority.
 :::
 
-::: info     
-***Note!** At this stage you can also immediately select the desired connection type. If you are not yet sure about your choice, leave the "Connection" field at default.* More details about this field are described [here.](/farm_protect/configuration_fp.html#registration-form-and-connection-type-selection)  
-::: 
-
 ::: info  
 **Note!** The program can be launched in several modes. To do this, open PowerShell or `cmd.exe`, go to the directory with the Farm Protect program file, and run the command with one of the selected keys.
 
