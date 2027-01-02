@@ -23,7 +23,7 @@ In this option, traffic is saved but not encrypted. If your goal is traffic encr
 
 **Step 1:** Download the Farm Protect program from our website.
 
-**Step 2:** Launch the program. You will be asked to enter an email to register an account, review the privacy policy, and select a connection type. The connection types are described just below; be sure to review them before registering. Review the policy and check the consent checkbox. Then enter your email and click the "Send verification code" button. A confirmation code will be sent to your email. Enter it in the "Verification code" field and click the registration confirmation button.
+**Step 2:** Launch the program. You will be asked to enter an email to register an account, review the privacy policy, and select a connection type. The connection types are described just [below](/farm_protect/Farm_Protect_Installation_and_Configuration_Guide.html#connection-type-selection); be sure to review them before registering. Review the policy and check the consent checkbox. Then enter your email and click the "Send verification code" button. A confirmation code will be sent to your email. Enter it in the "Verification code" field and click the registration confirmation button.
 
 ### Connection type selection
 
