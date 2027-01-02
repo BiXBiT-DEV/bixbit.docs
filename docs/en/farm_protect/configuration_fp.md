@@ -4,6 +4,8 @@ seoTitle: Farm protect | Initial Setup and Configuration Farm protect| BiXBiT Do
 description: Initial Setup and Configuration
 order: 2
 ---
+# Initial setup and configuration
+
 ## `proxy.conf` File
 
 The configuration is stored in JSON. If the file is missing or empty, the application creates the default configuration. On startup, the file is read, normalized, and written back. Therefore, the Windows account needs write permissions.
