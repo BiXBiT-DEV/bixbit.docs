@@ -2,29 +2,8 @@
 title: Initial Setup and Configuration
 seoTitle: Farm protect | Initial Setup and Configuration Farm protect| BiXBiT Docs
 description: Initial Setup and Configuration
-order: 1
+order: 2
 ---
-# Initial Setup and Configuration
-
-## Registration Form and Connection Type Selection
-
-On the first launch of the client side, the registration form opens. In addition to the email field, it contains a **"Connection"** field. There you can immediately select the connection type through which all Farm Protect traffic will be routed.
-
-This matters on first launch: in some cases, registration may fail if the selected connection type does not work for you.
-
-Three connection methods are available:
-
-1. **Without a remote server (direct).** The connection goes directly to the BiXBiT authorization server.
-![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/modal-fp-no-server-en.png)
-2. **BiXBiT proxy servers.** Our own servers through which traffic is routed to the authorization server. If you select this connection type, all Farm Protect traffic will pass through them, including after signing in to Farm Protect. Note that using this method may incur a fee based on the dev fee principle in our firmware. The fee is charged for devices connected to Farm Protect. If necessary, these servers can be disabled or changed after signing in to Farm Protect. See the note below for details.
-![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/modal-fp-bixbit-server-en.png)
-3. **Custom server.** Select your server through which the connection to the authorization server and subsequent traffic after signing in to Farm Protect will go. After selecting this option, specify the server URL, login, and password.
-![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/modal-fp-your-server-en.png)
-
-::: info
-**Note!** After registration and signing in to Farm Protect, the connection type can be changed. To do this, go to **Settings → Remote servers**, find the server in the table, and delete it (trash icon) or edit it (pencil icon). You can also add multiple remote servers. The higher the server in the table, the higher its priority.
-:::
-
 ## `proxy.conf` File
 
 The configuration is stored in JSON. If the file is missing or empty, the application creates the default configuration. On startup, the file is read, normalized, and written back. Therefore, the Windows account needs write permissions.

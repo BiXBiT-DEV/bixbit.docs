@@ -4,7 +4,7 @@ seoTitle: >-
   Farm protect | Instructions for Installing and Configuring the Client Side of
   Farm Protect | BiXBiT Docs
 description: Instructions for Installing and Configuring the Client Side of Farm Protect
-order: 3
+order: 1
 ---
 # Instructions for Installing and Configuring the Client Side of Farm Protect
 
@@ -23,11 +23,26 @@ In this option, traffic is saved but not encrypted. If your goal is traffic encr
 
 **Step 1:** Download the Farm Protect program from our website.
 
-**Step 2:** Launch the program. You will be prompted to enter an email to register an account and review the privacy policy. Review the policy and check the consent checkbox. Then enter your email and click the "Send verification code" button. A confirmation code will be sent to your email. Enter it in the "Verification code" field and click the registration confirmation button.
+**Step 2:** Launch the program. You will be asked to enter an email to register an account, review the privacy policy, and select a connection type. The connection types are described just below; be sure to review them before registering. Review the policy and check the consent checkbox. Then enter your email and click the "Send verification code" button. A confirmation code will be sent to your email. Enter it in the "Verification code" field and click the registration confirmation button.
 
-::: info     
-***Note!** At this stage you can also immediately select the desired connection type. If you are not yet sure about your choice, leave the "Connection" field at default.* More details about this field are described [here.](/farm_protect/configuration_fp.html#registration-form-and-connection-type-selection)  
-::: 
+### Connection type selection
+
+On the first launch of the client side, the registration form opens. In addition to the email field, it contains a **"Connection"** field. There you can immediately select the connection type through which all Farm Protect traffic will be routed.
+
+This matters on first launch: in some cases, registration may fail if the selected connection type does not work for you.
+
+Three connection methods are available:
+
+1. **Without a remote server (direct).** The connection goes directly to the BiXBiT authorization server.
+![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/modal-fp-no-server-en.png)
+2. **BiXBiT proxy servers.** Our own servers through which traffic is routed to the authorization server. If you select this connection type, all Farm Protect traffic will pass through them, including after signing in to Farm Protect. Note that using this method may incur a fee based on the dev fee principle in our firmware. The fee is charged for devices connected to Farm Protect. If necessary, these servers can be disabled or changed after signing in to Farm Protect. See the note below for details.
+![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/modal-fp-bixbit-server-en.png)
+3. **Custom server.** Select your server through which the connection to the authorization server and subsequent traffic after signing in to Farm Protect will go. After selecting this option, specify the server URL, login, and password.
+![WhatsMinerTool, Miner IP Management: Start IP 192.168.10.1, End IP 192.168.10.255, Add, отмеченный диапазон, OK (шаги 1–6)](/images/modal-fp-your-server-en.png)
+
+::: info
+**Note!** After registration and signing in to Farm Protect, the connection type can be changed. To do this, go to **Settings → Remote servers**, find the server in the table, and delete it (trash icon) or edit it (pencil icon). You can also add multiple remote servers. The higher the server in the table, the higher its priority.
+:::
 
 ::: info  
 **Note!** The program can be launched in several modes. To do this, open PowerShell or `cmd.exe`, go to the directory with the Farm Protect program file, and run the command with one of the selected keys.

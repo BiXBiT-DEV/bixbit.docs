@@ -6,6 +6,6 @@ seoTitle: >-
 description: >-
   Here you can find a description of all important elements of the Farm Protect
   program interface.
-order: 2
+order: 3
 ---
 Here you can find a description of all important elements of the Farm Protect program interface.
