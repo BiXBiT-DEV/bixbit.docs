@@ -1,7 +1,7 @@
 ---
 title: >-
-  Описание и рекомендации по ошибкам, которые могут возникнуть при работе с Farm
-  Protect
+  Описание и рекомендации по ошибкам и эвенты, которые могут возникнуть при
+  работе с Farm Protect
 seoTitle: Farm protect | Ошибки Farm protect | BiXBiT Docs
 description: Ошибки в консоли и в логах Farm protect
 order: 7
