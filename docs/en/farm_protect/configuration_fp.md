@@ -2,7 +2,7 @@
 title: Initial Setup and Configuration
 seoTitle: Farm protect | Initial Setup and Configuration Farm protect| BiXBiT Docs
 description: Initial Setup and Configuration
-order: 1
+order: 2
 ---
 # Initial Setup and Configuration
 
